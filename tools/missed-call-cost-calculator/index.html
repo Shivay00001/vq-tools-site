@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missed Call Cost Calculator for Small Business | VisionQuantech</title>
+<meta name="description" content="Free missed call cost calculator for small business: enter missed calls per week and average job value to see your monthly and yearly lost revenue — with the full math shown.">
+<link rel="canonical" href="https://visionquantech.com/tools/missed-call-cost-calculator/">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Missed Call Cost Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"},"provider":{"@type":"Organization","name":"VisionQuantech","address":{"@type":"PostalAddress","addressLocality":"New Delhi","addressCountry":"IN"}}}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/">Vision<span>Quantech</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/missed-call-text-back/">Text-Back Service</a></li>
+      <li><a href="/tools/missed-call-text-generator/">SMS Generator</a></li>
+      <li><a href="/tools/missed-call-cost-calculator/" aria-current="page">Cost Calculator</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a> › <a href="/tools/missed-call-cost-calculator/">Tools</a> › Missed call cost calculator</p>
+  </div>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="kicker">Free tool · no signup</p>
+      <h1>Missed Call Cost Calculator</h1>
+      <p>Three numbers. Thirty seconds. The honest math on what your unanswered calls are costing you every month — and how much an instant text-back could recover. Everything runs in your browser.</p>
+
+      <!-- AdSense: header ad (responsive) -->
+
+      <form class="tool" id="cost-calculator-form">
+        <div class="grid-2">
+          <div class="field">
+            <label for="c-missed">Missed calls per week</label>
+            <input type="number" id="c-missed" min="0" step="1" value="10">
+            <small>Calls you couldn't pick up — during jobs, after hours, line busy.</small>
+          </div>
+          <div class="field">
+            <label for="c-value">Average job value ($)</label>
+            <input type="number" id="c-value" min="0" step="1" value="150">
+            <small>What one typical customer is worth to you.</small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-answer">Roughly what % of missed callers ever get back to you?</label>
+          <input type="number" id="c-answer" min="0" max="100" step="1" value="50">
+          <small>Be honest — most businesses overestimate this. (Used for context only.)</small>
+        </div>
+        <button class="btn" type="submit">Calculate my losses</button>
+      </form>
+
+      <div class="result hidden" id="calculator-result">
+        <h2>Your numbers</h2>
+        <div class="calc-row">
+          <div class="calc-cell">
+            <h4>Missed calls / month</h4>
+            <p class="big-number" id="r-missed">0</p>
+          </div>
+          <div class="calc-cell">
+            <h4>Revenue at risk / month</h4>
+            <p class="big-number" id="r-lost-mo">$0</p>
+          </div>
+          <div class="calc-cell">
+            <h4>Revenue at risk / year</h4>
+            <p class="big-number" id="r-lost-yr">$0</p>
+          </div>
+        </div>
+        <p><strong>Recoverable with an instant text-back</strong> (est. 40% recovery rate): <strong id="r-recover">$0</strong> / month.</p>
+        <div class="math"><span class="c">// the math, step by step</span><br>missed_per_month = <span id="m1">10</span> × 4.33 = <span id="r-missed2">43</span> calls<br>lost_per_month = <span id="r-missed3">43</span> × $<span id="m2">150</span> = <span id="r-lost-mo2">$0</span><br>lost_per_year = monthly × 12 = <span id="r-lost-yr2">$0</span><br>recoverable = lost_per_month × 40% = <span id="r-recover2">$0</span> <span class="c">// instant text-back recovery rate</span></div>
+        <p style="font-size:.9rem;color:var(--ink-soft)">Estimates, not promises — but the direction is right for almost every trade and local service business.</p>
+        <p><a class="btn" href="/missed-call-text-back/">Stop the leak — free 30-day pilot</a></p>
+      </div>
+
+      <!-- AdSense: in-article ad (after tool) -->
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap prose">
+      <h2>Why missed calls are the most expensive problem nobody measures</h2>
+      <p>Ad spend gets dashboards. Website traffic gets analytics. But the phone — still the highest-intent channel for plumbers, electricians, clinics, salons, lawyers and every local service — usually gets nothing. Nobody counts the calls that didn't connect. So the leak stays invisible, month after month.</p>
+
+      <h3>The math, in plain words</h3>
+      <p>Take the calls you miss in a typical week and multiply by 4.33 (the average number of weeks in a month). Multiply that by what one average job is worth. That's your monthly revenue at risk. Multiply by twelve for the yearly figure that usually makes owners go quiet.</p>
+      <p>A concrete example: miss 10 calls a week at $150 a job and you're looking at roughly 43 missed calls a month — $6,500 of revenue walking past your business every 30 days, or $78,000 a year. Even if half those callers eventually reach you another way, the other half called someone else.</p>
+
+      <h3>Where the 40% recovery estimate comes from</h3>
+      <p>The calculator's "recoverable" figure assumes an instant text-back recovers about 40% of otherwise-lost callers. That's deliberately conservative. The logic: a caller who gets an immediate, personal-feeling text with a booking link has no reason to keep dialling around — the most common outcome is they wait, book, or reply. Businesses running text-back report recovery rates between 30% and 60% depending on trade and response speed; we use the low end so the estimate stays honest.</p>
+
+      <!-- AdSense: sidebar ad (desktop) / in-content on mobile -->
+
+      <h3>What the calculator doesn't count (and why the real number is bigger)</h3>
+      <ul>
+        <li><strong>Repeat business.</strong> A lost first-time caller is also a lost lifetime customer. One $150 job is often $1,500 over three years.</li>
+        <li><strong>Reviews.</strong> Callers you save with a fast text become reviewers. Callers you lose become nobody.</li>
+        <li><strong>After-hours premium.</strong> Emergency and after-hours jobs usually carry the highest margins — exactly the calls you're least likely to answer.</li>
+      </ul>
+
+      <h3>Three ways to shrink the number</h3>
+      <p><strong>1. Answer more calls</strong> — the obvious one, and the hardest when you're on a job. <strong>2. Text back instantly</strong> — our <a href="/missed-call-text-back/">missed call text back service</a> does this automatically within seconds, 24/7, starting with a free 30-day pilot. <strong>3. Make booking self-serve</strong> — a booking link in every message (generate yours free with the <a href="/tools/missed-call-text-generator/">SMS template generator</a>) lets midnight callers convert without you lifting a finger.</p>
+      <p>Run your numbers above. If the yearly figure stings, that's the point — now you know exactly what fixing it is worth.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>VisionQuantech</h4>
+        <p style="font-size:.95rem;color:var(--ink-soft)">Free business tools and AI automation for small businesses. New Delhi, India.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/missed-call-text-generator/">SMS template generator</a></li>
+          <li><a href="/tools/missed-call-cost-calculator/">Missed call cost calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/missed-call-text-back/">Missed call text back</a></li>
+          <li><a href="/contact/">Get a demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 VisionQuantech · New Delhi, India</span>
+      <span><a href="/privacy/">Privacy</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

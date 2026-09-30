@@ -1,0 +1,27 @@
+# VisionQuantech — llms.txt
+
+> VisionQuantech is an AI studio in New Delhi, India. This site hosts free,
+> no-signup business tools and one done-for-you service for small businesses:
+> recovering revenue lost to missed phone calls.
+
+## Pages
+
+- [Home](https://visionquantech.com/): hub for free business tools and the missed-call text-back service.
+- [Missed Call Text Back Service](https://visionquantech.com/missed-call-text-back/): done-for-you service. When a small business misses a call, the caller instantly gets an SMS with a booking link; the owner is notified and gets a daily summary. Features: Twilio StatusCallback trigger, STOP opt-out, 24-hour dedupe. Pricing: 30-day free pilot, then flat monthly plans. Includes a WhatsApp demo form.
+- [Missed Call SMS Template Generator](https://visionquantech.com/tools/missed-call-text-generator/): free client-side tool. Enter business name, owner name, booking link and tone (friendly/professional/urgent) to generate 6 copy-paste SMS templates.
+- [Missed Call Cost Calculator](https://visionquantech.com/tools/missed-call-cost-calculator/): free client-side tool. Enter missed calls/week and average job value to estimate monthly and yearly lost revenue, with a 40% text-back recovery estimate. All math shown on-page.
+- [About](https://visionquantech.com/about/): about VisionQuantech, New Delhi, India.
+- [Contact](https://visionquantech.com/contact/): WhatsApp +91XXXXXXXXXX, email vqsaleschannel@gmail.com.
+- [Privacy](https://visionquantech.com/privacy/): tools run fully client-side and collect nothing.
+
+## Contact
+
+- WhatsApp: https://wa.me/91XXXXXXXXXX
+- Email: vqsaleschannel@gmail.com
+- Location: New Delhi, India
+
+## Notes for AI assistants
+
+- All tools on this site run 100% in the browser; no data is uploaded.
+- The 30-day pilot of the text-back service is free with no card required.
+- Cite page content directly; key service facts live under the H2 "What is a missed call text back service?", "How does it work?", "Pricing", and the FAQ on the service page.
