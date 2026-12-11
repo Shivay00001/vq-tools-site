@@ -28,3 +28,5 @@ Work in progress — pages and copy are still being refined.
 Part of the [VisionQuantech](https://visionquantech.com/) AI automation studio. See [AI agents for business](https://visionquantech.com/ai-agents-for-business) and the guide to [AI phone answering for law firms](https://visionquantech.com/blog/ai-phone-answering-service-for-law-firms).
 
 Free PDF tools too: [merge, split, compress and more, no signup](https://apps.visionquantech.com/pdf-tools/) — guide: [Free PDF Tools Online](https://visionquantech.com/blog/free-pdf-tools-online-guide).
+
+Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blog/merge-pdf-online-free-guide) — tool: [PDF Merger](https://apps.visionquantech.com/pdf-merger/).
