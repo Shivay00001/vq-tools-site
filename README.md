@@ -30,3 +30,4 @@ Part of the [VisionQuantech](https://visionquantech.com/) AI automation studio. 
 Free PDF tools too: [merge, split, compress and more, no signup](https://apps.visionquantech.com/pdf-tools/) — guide: [Free PDF Tools Online](https://visionquantech.com/blog/free-pdf-tools-online-guide).
 
 Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blog/merge-pdf-online-free-guide) — tool: [PDF Merger](https://apps.visionquantech.com/pdf-merger/).
+- **Split PDF pages online free, no signup** — ranges to one PDF or every page to a ZIP, in your browser: [tool](https://apps.visionquantech.com/pdf-splitter/) · [complete guide](https://visionquantech.com/blog/split-pdf-online-free-guide)
