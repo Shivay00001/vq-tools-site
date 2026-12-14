@@ -32,3 +32,5 @@ Free PDF tools too: [merge, split, compress and more, no signup](https://apps.vi
 Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blog/merge-pdf-online-free-guide) — tool: [PDF Merger](https://apps.visionquantech.com/pdf-merger/).
 - **Split PDF pages online free, no signup** — ranges to one PDF or every page to a ZIP, in your browser: [tool](https://apps.visionquantech.com/pdf-splitter/) · [complete guide](https://visionquantech.com/blog/split-pdf-online-free-guide)
 - [Compress PDF online free — no signup, no upload (complete guide)](https://visionquantech.com/blog/compress-pdf-online-free-guide) · [Free PDF compressor tool](https://apps.visionquantech.com/pdf-compressor/)
+
+- [Free URL shortener with analytics](https://visionquantech.com/url-shortener/) — short links with click counts, custom aliases, expiry and QR codes, no signup. Full comparison guide: [Free URL Shortener with Analytics](https://visionquantech.com/blog/free-url-shortener-with-analytics-guide.html).
