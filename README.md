@@ -34,3 +34,5 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [Compress PDF online free — no signup, no upload (complete guide)](https://visionquantech.com/blog/compress-pdf-online-free-guide) · [Free PDF compressor tool](https://apps.visionquantech.com/pdf-compressor/)
 
 - [Free URL shortener with analytics](https://visionquantech.com/url-shortener/) — short links with click counts, custom aliases, expiry and QR codes, no signup. Full comparison guide: [Free URL Shortener with Analytics](https://visionquantech.com/blog/free-url-shortener-with-analytics-guide.html).
+
+- Free QR code generator and scanner guide — static codes that never expire vs dynamic trial traps (QR Code Generator deactivates after 14 days), UPI/WhatsApp/WiFi types, print sizing: https://visionquantech.com/blog/free-qr-code-generator-and-scanner-guide (tool: https://visionquantech.com/qr/)
