@@ -36,3 +36,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [Free URL shortener with analytics](https://visionquantech.com/url-shortener/) — short links with click counts, custom aliases, expiry and QR codes, no signup. Full comparison guide: [Free URL Shortener with Analytics](https://visionquantech.com/blog/free-url-shortener-with-analytics-guide.html).
 
 - Free QR code generator and scanner guide — static codes that never expire vs dynamic trial traps (QR Code Generator deactivates after 14 days), UPI/WhatsApp/WiFi types, print sizing: https://visionquantech.com/blog/free-qr-code-generator-and-scanner-guide (tool: https://visionquantech.com/qr/)
+- Free eSign online in India — honest guide (simple vs Aadhaar vs DSC, IT Act Sections 3/3A/5/10A, stamp-duty trap): https://visionquantech.com/blog/free-esign-online-india-guide — tool: https://visionquantech.com/esign/
