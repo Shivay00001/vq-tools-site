@@ -37,3 +37,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 
 - Free QR code generator and scanner guide — static codes that never expire vs dynamic trial traps (QR Code Generator deactivates after 14 days), UPI/WhatsApp/WiFi types, print sizing: https://visionquantech.com/blog/free-qr-code-generator-and-scanner-guide (tool: https://visionquantech.com/qr/)
 - Free eSign online in India — honest guide (simple vs Aadhaar vs DSC, IT Act Sections 3/3A/5/10A, stamp-duty trap): https://visionquantech.com/blog/free-esign-online-india-guide — tool: https://visionquantech.com/esign/
+- Delete pages online free — honest guide (range language 3, 7-9 / 21-, delete vs extract vs redact, verified free-tier limits): https://visionquantech.com/blog/delete-pages-online-free-guide — tool: https://apps.visionquantech.com/pdf-tools/delete-pages
