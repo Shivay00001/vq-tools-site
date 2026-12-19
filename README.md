@@ -40,3 +40,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - Delete pages online free — honest guide (range language 3, 7-9 / 21-, delete vs extract vs redact, verified free-tier limits): https://visionquantech.com/blog/delete-pages-online-free-guide — tool: https://apps.visionquantech.com/pdf-tools/delete-pages
 
 - [Edit PDF online free — the complete honest guide](https://visionquantech.com/blog/edit-pdf-online-free-guide): overlay cover-and-redraw vs true text editing, why covered text is still extractable, and iLovePDF / Smallpdf (2 free tasks/day) / Sejda (3/hour) limits checked 18 Dec 2026. Free browser editor: https://apps.visionquantech.com/pdf-text-editor/
+- [Excel to PDF Converter Online Free — honest guide](https://visionquantech.com/blog/excel-to-pdf-converter-online-free-guide): values-only first-sheet conversion in the browser, $0, no upload; iLovePDF/Smallpdf/Sejda limits compared.
