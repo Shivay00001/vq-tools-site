@@ -41,3 +41,5 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 
 - [Edit PDF online free — the complete honest guide](https://visionquantech.com/blog/edit-pdf-online-free-guide): overlay cover-and-redraw vs true text editing, why covered text is still extractable, and iLovePDF / Smallpdf (2 free tasks/day) / Sejda (3/hour) limits checked 18 Dec 2026. Free browser editor: https://apps.visionquantech.com/pdf-text-editor/
 - [Excel to PDF Converter Online Free — honest guide](https://visionquantech.com/blog/excel-to-pdf-converter-online-free-guide): values-only first-sheet conversion in the browser, $0, no upload; iLovePDF/Smallpdf/Sejda limits compared.
+
+- [Extract text from PDF online free — honest guide](https://visionquantech.com/blog/extract-text-online-free-guide): what a browser text-layer extractor really returns (one line per page, no OCR, scanned PDFs empty), compared with iLovePDF, Smallpdf, Sejda and PDF24.
