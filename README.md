@@ -43,3 +43,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [Excel to PDF Converter Online Free — honest guide](https://visionquantech.com/blog/excel-to-pdf-converter-online-free-guide): values-only first-sheet conversion in the browser, $0, no upload; iLovePDF/Smallpdf/Sejda limits compared.
 
 - [Extract text from PDF online free — honest guide](https://visionquantech.com/blog/extract-text-online-free-guide): what a browser text-layer extractor really returns (one line per page, no OCR, scanned PDFs empty), compared with iLovePDF, Smallpdf, Sejda and PDF24.
+- New guide: [JPG to PDF online free](https://visionquantech.com/blog/jpg-to-pdf-online-free-guide.html) — convert JPG/PNG photos to a PDF entirely in your browser (A4, Letter, or fit-to-image pages), with a full comparison of upload-based converters.
