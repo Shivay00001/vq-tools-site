@@ -44,3 +44,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 
 - [Extract text from PDF online free — honest guide](https://visionquantech.com/blog/extract-text-online-free-guide): what a browser text-layer extractor really returns (one line per page, no OCR, scanned PDFs empty), compared with iLovePDF, Smallpdf, Sejda and PDF24.
 - New guide: [JPG to PDF online free](https://visionquantech.com/blog/jpg-to-pdf-online-free-guide.html) — convert JPG/PNG photos to a PDF entirely in your browser (A4, Letter, or fit-to-image pages), with a full comparison of upload-based converters.
+- [PDF to Word online free — honest guide](https://visionquantech.com/blog/pdf-to-word-online-free-guide): convert a PDF to an editable Word document 100% in your browser (no upload, no sign-up, .doc/.md/.txt output); honest text-layer limits vs iLovePDF, Smallpdf, Adobe and Google Docs.
