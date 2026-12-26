@@ -48,3 +48,5 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [Rotate PDF Online Free — Complete Honest Guide](https://visionquantech.com/blog/rotate-pdf-online-free-guide): fix sideways/upside-down PDF pages (90/180/270, selected pages) in your browser, no upload.
 
 - [PDF to JPG Online Free — Complete Honest Guide](https://visionquantech.com/blog/pdf-to-jpg-online-free-guide): convert PDF pages to JPG/PNG in your browser, no upload, no sign-up.
+
+- [PDF to Excel Online Free: The Complete Honest Guide (2026)](https://visionquantech.com/blog/pdf-to-excel-online-free-guide) — PDF tables to CSV for Excel/Sheets in your browser, no upload, honest limits vs iLovePDF/Smallpdf/Sejda.
