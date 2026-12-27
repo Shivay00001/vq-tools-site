@@ -50,3 +50,4 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [PDF to JPG Online Free — Complete Honest Guide](https://visionquantech.com/blog/pdf-to-jpg-online-free-guide): convert PDF pages to JPG/PNG in your browser, no upload, no sign-up.
 
 - [PDF to Excel Online Free: The Complete Honest Guide (2026)](https://visionquantech.com/blog/pdf-to-excel-online-free-guide) — PDF tables to CSV for Excel/Sheets in your browser, no upload, honest limits vs iLovePDF/Smallpdf/Sejda.
+- [Add Watermark to PDF Online Free — Complete Honest Guide](https://visionquantech.com/blog/add-watermark-to-pdf-online-free-guide): diagonal CONFIDENTIAL/DRAFT stamp plus page numbers, 100% in-browser, no upload, $0.
