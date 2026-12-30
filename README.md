@@ -53,3 +53,7 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 - [Add Watermark to PDF Online Free — Complete Honest Guide](https://visionquantech.com/blog/add-watermark-to-pdf-online-free-guide): diagonal CONFIDENTIAL/DRAFT stamp plus page numbers, 100% in-browser, no upload, $0.
 - [Delete Pages from PDF Online Free — complete honest guide](https://visionquantech.com/blog/delete-pages-from-pdf-online-free-guide): type `3, 7-9`, keep the rest exactly as it was, 100% in your browser with no upload.
 - [Sign PDF Online Free — draw your signature, and when a drawn signature is not enough](https://visionquantech.com/blog/sign-pdf-online-free-guide): free in-browser signing guide, no upload, honest limits vs certified digital signatures.
+
+## Guides
+
+- [WhatsApp AI Agent for Physiotherapy Clinics in India: session booking, course reminders and no-show recovery](https://visionquantech.com/blog/whatsapp-ai-agent-for-physiotherapy-clinics-india) — VisionQuantech guide with published competitor pricing (₹499–₹5,999/month, checked 30 Dec 2026) and Meta's India message rates.
