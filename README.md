@@ -57,3 +57,5 @@ Merge only: [Merge PDF online free, no watermark](https://visionquantech.com/blo
 ## Guides
 
 - [WhatsApp AI Agent for Physiotherapy Clinics in India: session booking, course reminders and no-show recovery](https://visionquantech.com/blog/whatsapp-ai-agent-for-physiotherapy-clinics-india) — VisionQuantech guide with published competitor pricing (₹499–₹5,999/month, checked 30 Dec 2026) and Meta's India message rates.
+
+- [WhatsApp AI Agent for Study Abroad and Immigration Consultants in India (2027)](https://visionquantech.com/blog/whatsapp-ai-agent-for-study-abroad-consultants-india) — enquiry qualification by country/course/budget, counsellor booking, document and deadline reminders, honest competitor costs checked 1 Jan 2027.
